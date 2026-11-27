@@ -1,4 +1,4 @@
-# Sistema Tienda de Videojuegos — Sistemas Distribuidos
+# Sistema Tienda de Videojuegos
 
 Sistema web en PHP que corre en contenedores Docker junto a dos bases de datos.
 
